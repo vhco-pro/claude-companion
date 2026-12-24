@@ -1,5 +1,5 @@
 {
-  "originHash" : "0de2fad701b99aceeb4775400bf4ac53a8b087b7dcdd76667ab5c00c4067e6e2",
+  "originHash" : "44107ec724b49e5ade88014a03d84af01aefaeefe596d45eadb1697dc44febd8",
   "pins" : [
     {
       "identity" : "grdb.swift",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/jpsim/Yams.git",
       "state" : {
-        "revision" : "a2bfbce1e81b25c497111762e8082d1062c9cee0",
-        "version" : "6.3.0"
+        "revision" : "ec58c1dfc0eed69642d2a68458449e72edcdcabf",
+        "version" : "6.4.1"
       }
     }
   ],
